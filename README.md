@@ -8,7 +8,7 @@ Mỗi video dọc dài khoảng 17 giây: 6 cảnh cùng một buổi quay, 3 c�
 
 1. Tải kho này về máy có cài CapCut Desktop. Trên Windows nên để ở `C:\Beemi_CapCut`.
 2. Mở thư mục bằng AI chạy được lệnh trên máy (Claude Code, Antigravity, Cursor...).
-3. Nhắn: **"Đọc file DOC_TRUOC.md rồi làm theo"**.
+3. Nhắn: **"Đọc file kebanbeemi.md rồi làm theo"**.
 
 AI sẽ kiểm tra máy, hỏi thư mục source, phân loại clip, dựng thử 1 video cho bạn duyệt rồi mới làm cả đợt.
 
@@ -39,7 +39,7 @@ Cách dựng đã dùng thật trên Mac. Bộ dành cho máy mới đã diễn 
 
 | Đường dẫn | Nội dung |
 |---|---|
-| `DOC_TRUOC.md` | Hướng dẫn đầy đủ cho AI |
+| `kebanbeemi.md` | Hướng dẫn đầy đủ cho AI |
 | `code/` | Các script |
 | `tai_nguyen/lut/` | LUT của DJI Pocket 3 |
 
