@@ -2,7 +2,7 @@
 Mức nhạc nền dùng chung cho script dựng và audit.
 
 Nhạc chỉ là nền: mỗi đoạn nhạc được đo độ to thật (LUFS) rồi tính volume để mọi video ra cùng một mức.
--25 LUFS lấy theo mức Hữu Anh tự chỉnh tay trong CapCut (31.12.2026: -24,6). Muốn nhỏ hơn thì giảm số này, ví dụ -28.
+-25 LUFS lấy theo mức chỉnh tay thực tế trong CapCut (khoảng -24,6). Muốn nhỏ hơn thì giảm số này, ví dụ -28.
 """
 import re
 import subprocess
