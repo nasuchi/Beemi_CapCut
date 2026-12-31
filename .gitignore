@@ -1,0 +1,22 @@
+# Riêng của từng máy, tự sinh ra
+code/cau_hinh.json
+code/catalog_rieng.json
+code/clip_da_loai.json
+code/mau/
+backup/
+duyet_hinh/
+phan_loai/
+ffmpeg/
+
+# Source, nhạc và logo không đưa lên kho
+*.mp3
+*.png
+*.mp4
+*.MP4
+*.mov
+*.MOV
+
+__pycache__/
+*.part
+.DS_Store
+Thumbs.db
